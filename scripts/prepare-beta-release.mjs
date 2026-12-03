@@ -1,3 +1,5 @@
+// 准备一次测试版发布：从远端 tag 推算下一个测试版号、校验源码 SHA、写 GitHub Actions 输出。
+// 用法：`node scripts/prepare-beta-release.mjs`（CI 内跑）；退出码 0 正常，前置不符即抛错。
 import { appendFileSync, readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { allocateBetaVersion, resolveBetaTarget } from './release-version.mjs';

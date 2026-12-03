@@ -1,3 +1,5 @@
+// **版本号唯一入口**：`npm run version:set -- <完整 X.Y.Z>`，把版本同步进六个版本文件（不要手改单个文件）。
+// 用法见 AGENTS.md「版本号只走仓库脚本」；退出码 0 正常，版本非法即抛错。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

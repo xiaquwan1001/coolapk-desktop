@@ -1,3 +1,5 @@
+// 测试版更新日志归档：把本次测试版的更新日志追加进对应 GitHub Release 正文（archiveBetaNotes）。
+// 由 .github 发布流程/test-beta-release.mjs 调用，不单独跑。
 import { appendFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';

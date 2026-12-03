@@ -295,6 +295,19 @@ docs/screenshots/            界面预览截图
 .github/workflows/build.yml  跨平台构建流程
 ```
 
+## 文档
+
+| 文档 | 内容 |
+|---|---|
+| [`docs/COOLAPK_API_DOCUMENTATION.md`](docs/COOLAPK_API_DOCUMENTATION.md) | 酷安官方客户端**全量原生接口**逆向文档（请求方式、鉴权 Header、路径、参数、字段含义） |
+| [`docs/coolapk-api.md`](docs/coolapk-api.md) | 本项目**实际接入**的接口总览与可用性测试结论 |
+| [`docs/agent-bridge.md`](docs/agent-bridge.md) | 本地 Agent 接口：开关、监听方式、token、MCP、写操作闸门 |
+| [`docs/cookie-guide.md`](docs/cookie-guide.md) | 手动抓取/导入 Cookie（备用登录方式） |
+| [`docs/beta-release.md`](docs/beta-release.md) | 测试版发布流程（GitHub Actions「发布测试版本」） |
+| [`docs/performance-diagnostics.md`](docs/performance-diagnostics.md) | 性能诊断日志：各平台自动输出，卡顿后立即导出 |
+| [`docs/mobile-pull-refresh-audit.md`](docs/mobile-pull-refresh-audit.md) | 下拉刷新的全量页面评估与实际接入清单（2026-10-19） |
+| [`scripts/README.md`](scripts/README.md) | **脚本登记表**：版本/发布、构建打包、测试（逻辑/CDP 真窗口）、Vite 插件；新增脚本必须在此加一行 |
+
 ## 登录说明
 
 公开浏览功能（查看动态、评论、图文等）无需登录即可使用。若需发帖、评论、点赞、私信等互动操作，可在客户端右上角唤起登录弹窗：

@@ -1,3 +1,5 @@
+// 为指定源码 SHA 创建测试版带注释 tag（拒绝非法版本、拒绝非完整 SHA、拒绝覆盖已有 tag）。
+// 用法：由 prepare-beta-release.mjs 调用；导出 createBetaTag(tag, sourceSha)。
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
