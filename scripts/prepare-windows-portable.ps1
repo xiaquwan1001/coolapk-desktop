@@ -1,3 +1,5 @@
+# 打包 Windows 便携版（x64 / arm64）：按架构解析 Rust target、拷产物与运行时依赖、生成便携包。
+# 用法：`.\scripts\prepare-windows-portable.ps1 -Architecture x64`；出错即 throw（非 0 退出）。
 param(
   [Parameter(Mandatory = $true)]
   [ValidateSet('x64', 'arm64')]

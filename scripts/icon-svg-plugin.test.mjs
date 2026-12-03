@@ -1,3 +1,5 @@
+// icon-svg-plugin 的单测：内置 SVG 图标注入后不依赖字体资源（`node --test`）。
+// 用法：`node --test scripts/icon-svg-plugin.test.mjs`；退出码 0 全过。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createAndroidIconCss } from './icon-svg-plugin.ts';

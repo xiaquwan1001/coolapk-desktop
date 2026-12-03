@@ -1,3 +1,5 @@
+// 收集测试版发布资产：按 `BETA_VERSION` 从构建输出里挑文件、复制到发布目录并写 sha256 清单。
+// 用法：`BETA_VERSION=<X.Y.Z-beta.N> node scripts/collect-beta-assets.mjs`；退出码 0 正常，版本非法即抛错。
 import { mkdirSync, readdirSync, copyFileSync, writeFileSync, readFileSync } from 'node:fs';
 import { join, basename } from 'node:path';
 import { createHash } from 'node:crypto';

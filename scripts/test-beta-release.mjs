@@ -1,3 +1,5 @@
+// 测试版发布链的回归测试：版本分配、tag 创建、资产收集与更新日志归档的边界（`node --test`）。
+// 用法：`node --test scripts/test-beta-release.mjs`；退出码 0 全过。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, copyFileSync, readFileSync, writeFileSync, rmSync } from 'node:fs';

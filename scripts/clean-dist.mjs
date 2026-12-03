@@ -1,3 +1,5 @@
+// 清理构建产物目录 dist/（发布前重置，避免旧文件被一起打包）。
+// 用法：`node scripts/clean-dist.mjs`；退出码 0 正常。
 import { existsSync, lstatSync, readdirSync, rmdirSync, unlinkSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
